@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.contenedor {
+    width: 80%;
+    height: 100vh;
+    border: 0.1rem solid black;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header {
+    position: sticky;
+    top: 0;
+    text-align: center;
+    padding: 1%;
+    border-bottom: 0.1rem solid black;
+    background: #eee;
+}
+
+
+.contenido {
+    flex: 1;
+    overflow-y: auto;
+    padding: 2%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4%; 
+}
+
+
+.indice ul {
+    margin-left: 2%;
+}
+
+.indice a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.receta {
+    border: 0.1rem solid black;
+    padding: 3%; 
+    border-radius: 0.5rem;
+    background: #dfe8f5;
+}
+
+
+.receta-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1%;
+}
+
+
+.receta-header a {
+    text-decoration: none;
+    color: black;
+    border: 0.1rem solid #0077cc;
+    padding: 0.3rem 0.6rem;
+    border-radius: 0.4rem;
+
+    background: #e6f2ff;
+}
+
+
+.receta-header a:hover {
+    background: #0077cc;
+    color: white;
+    transition: 0.3s;
+}
+.footer {
+    text-align: center;
+    padding: 1%;
+    border-top: 0.1rem solid black;
+    background: #e6f2ff;
+}

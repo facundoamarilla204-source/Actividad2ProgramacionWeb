@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.cv {
+    width: 80%;
+    height: 100%;
+    border: 0.1rem solid black;
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+}
+
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.info-personal {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+
+.foto {
+    width: 20%;
+    aspect-ratio: 1 / 1;
+    border: 0.1rem solid black;
+    border-radius: 1rem;
+    overflow: hidden;
+    border-radius: 30%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30%;
+}
+
+
+.contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+}
+
+
+.seccion {
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+}
+
+
+ul {
+    margin-left: 2%;
+}
+
+ul ul {
+    margin-left: 3%;
+}
+
+
+a {
+    color: black;
+    text-decoration: underline;
+}
+
+.footer {
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer a {
+    display: inline-block;
+    margin-top: 5%;
+}
+
+.empresa {
+    width: 80%;
+    height: 100%;
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+
+    border: 0.1rem solid black;
+}
+
+
+.header {
+    border-bottom: 0.1rem solid black;
+    padding-bottom: 2%;
+}
+
+
+.empresa .contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+}
+
+.empresa section {
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+}
+
+
+.empresa h2 {
+    margin-bottom: 0.5%;
+}
+
+
+.empresa ul {
+    margin-left: 2%;
+}
+
+
+iframe {
+    width: 100%;
+    height: 20vh;
+    border: 0;
+    margin-top: 1%;
+}
+
+
+.empresa footer {
+    text-align: center;
+    margin-top: auto;
+}
+
+.empresa footer a {
+    margin-top: 5%;
+}
+
+
+
+.caja_imagen img {
+    width: 100%;
+    height: 30vh;
+    object-fit: cover;
+    border-radius: 0.8rem;
+    margin-top: 1%;
+
+}
+
+
+
